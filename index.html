@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Performance Optimizer - RAM CYBER DEFENSE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-gamepad"></i> Game Performance Optimizer</h1>
+            <p>Maximize your gaming performance with advanced system tweaks</p>
+        </header>
+
+        <div class="optimizer-section">
+            <div class="warning-box">
+                <i class="fas fa-exclamation-triangle"></i>
+                <strong>Warning:</strong> This tool modifies system settings. Create a backup before proceeding.
+            </div>
+
+            <div class="controls">
+                <button id="backupBtn" class="btn secondary">
+                    <i class="fas fa-save"></i> Create System Backup
+                </button>
+                <button id="optimizeBtn" class="btn primary">
+                    <i class="fas fa-rocket"></i> Optimize for Gaming
+                </button>
+                <button id="restoreBtn" class="btn warning">
+                    <i class="fas fa-undo"></i> Restore Settings
+                </button>
+            </div>
+
+            <div class="status-section">
+                <h3>Status: <span id="status">Ready</span></h3>
+                <div id="progress" class="progress-bar" style="display: none;">
+                    <div class="progress-fill"></div>
+                </div>
+                <div id="results" class="results"></div>
+            </div>
+
+            <div class="features">
+                <h3>Optimization Features:</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <i class="fas fa-cogs"></i>
+                        <h4>System Services</h4>
+                        <p>Disable unnecessary Windows services</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <h4>Power Settings</h4>
+                        <p>Optimize power plan for maximum performance</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-network-wired"></i>
+                        <h4>Network Tweaks</h4>
+                        <p>Improve network settings for gaming</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-memory"></i>
+                        <h4>Memory Management</h4>
+                        <p>Optimize RAM usage and virtual memory</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-hdd"></i>
+                        <h4>Disk Optimization</h4>
+                        <p>Defragment and optimize disk performance</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>GPU Settings</h4>
+                        <p>Maximize graphics card performance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 RAM CYBER DEFENSE. Built for gamers by gamers.</p>
+            <a href="https://github.com/rami0702" target="_blank">
+                <i class="fab fa-github"></i> View on GitHub
+            </a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
